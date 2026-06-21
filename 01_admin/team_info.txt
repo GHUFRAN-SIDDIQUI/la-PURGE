@@ -1,0 +1,10 @@
+Project Title    : Selective Model Unlearning for Data Privacy in Neural Networks
+Team Number     : 5
+
+Members:
+  1. Name: Vedant Jawandhia   ID: 2022B4A70627P   Email: f20220627@pilani.bits-pilani.ac.in
+  2. Name: Daksh Ahuja   ID: 2022A7PS0123P   Email: f20220123@pilani.bits-pilani.ac.in
+  3. Name: Samyak Savi   ID: 2022B3A70635P   Email: f20220635@pilani.bits-pilani.ac.in
+  4. Name: Chavi Gupta   ID: 2022B3A70637P   Email: f20220637@pilani.bits-pilani.ac.in 
+
+Faculty: Pratik Narang
